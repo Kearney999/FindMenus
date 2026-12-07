@@ -108,7 +108,28 @@
     "cuisine": "",
     "establishmentType": "",
     "sortOrder": 20,
-    "subtitle": "",
+    "subtitle": "{
+  "MenuSettings": {
+    "title": "Rivieria",
+    "cuisine": "Cafe",
+    "establishmentType": "Mixed",
+    "subtitle": "The businesses personal description will go here when they upgrade beyond the free tier",
+    "tier": 1,
+    "sortOrder": 80
+  },
+  "MenuItems": [
+    {
+      "title": "Espresso",
+      "category": "Coffee",
+      "description": "",
+      "smallPrice": "",
+      "largePrice": "2.80",
+      "isGF": false,
+      "isV": false,
+      "isSpicy": false,
+      "containsNuts": false
+    },
+    {",
     "tier": 1,
     "telephone": "",
     "website": "",

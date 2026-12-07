@@ -3,7 +3,7 @@
     "title": "Rivieria",
     "cuisine": "Cafe",
     "establishmentType": "Mixed",
-    "subtitle": "Your description will go here when you move to the next tier",
+    "subtitle": "The businesses personal description will go here when they upgrade beyond the free tier",
     "tier": 1,
     "sortOrder": 80
   },
