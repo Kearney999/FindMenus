@@ -24,24 +24,25 @@
   let isOpen = false;
 
   function setMenuState(open) {
-    isOpen = open;
-    if (!subActions || !triggerBtn) return;
+  isOpen = open;
+  if (!subActions || !triggerBtn) return;
 
-    subActions.classList.toggle('is-open', isOpen);
-    subActions.setAttribute('aria-hidden', String(!isOpen));
-    triggerBtn.setAttribute('aria-expanded', String(isOpen));
+  subActions.classList.toggle('is-open', isOpen);
+  subActions.setAttribute('aria-hidden', String(!isOpen));
+  subActions.inert = !isOpen;
+  triggerBtn.setAttribute('aria-expanded', String(isOpen));
 
-    if (iconOpen && iconClose && triggerLabel) {
-      iconOpen.style.display = isOpen ? 'none' : 'block';
-      iconClose.style.display = isOpen ? 'block' : 'none';
-      triggerLabel.textContent = isOpen ? 'Close' : 'Contact Details';
-    }
-
-    if (!isOpen) {
-      if (hoursPopover) hoursPopover.hidden = true;
-      if (upgradePopover) upgradePopover.hidden = true;
-    }
+  if (iconOpen && iconClose && triggerLabel) {
+    iconOpen.style.display = isOpen ? 'none' : 'block';
+    iconClose.style.display = isOpen ? 'block' : 'none';
+    triggerLabel.textContent = isOpen ? 'Close' : 'Contact Details';
   }
+
+  if (!isOpen) {
+    if (hoursPopover) hoursPopover.hidden = true;
+    if (upgradePopover) upgradePopover.hidden = true;
+  }
+}
 
   previewBtns.forEach((btn) => {
     btn.addEventListener('click', (e) => {
